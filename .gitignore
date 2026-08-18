@@ -1,0 +1,3 @@
+# Root dependencies installed by `npm install` (the restored-src/node_modules
+# artifact is intentionally tracked and is not affected by this anchored rule).
+/node_modules/

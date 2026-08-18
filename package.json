@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-sourcemap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restore TypeScript sources from the @anthropic-ai/claude-code npm package sourcemap (research only).",
+  "scripts": {
+    "extract": "node extract-sources.js"
+  },
+  "dependencies": {
+    "source-map": "^0.7.4"
+  }
+}
